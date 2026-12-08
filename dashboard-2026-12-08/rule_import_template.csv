@@ -1,0 +1,4 @@
+DisplayName,Severity,Techniques,Status,Description,Query,OneNote,Watchlists,Reference
+"Example - impossible travel then mailbox rule",High,"[""T1078.004"",""T1564.008""]",Active,"Sign-in from an improbable location followed by an inbox rule that hides mail.","SigninLogs
+| where ResultType == 0",https://onenote.example/page,"HighValueAssets; ServiceAccounts",CA-001
+"Example - rule with no technique yet",Medium,[],Disabled,"Lands in the Unmapped bucket until you assign a technique.",,,,
